@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="مناحل الالفي - عسل طبيعي أصيل من قلب الطبيعة">
+<meta name="theme-color" content="#1a0a00">
+
+<!-- Open Graph -->
+<meta property="og:title" content="مناحل الالفي - عسل طبيعي أصيل">
+<meta property="og:description" content="عسل طبيعي 100% • جودة مضمونة • مذاق لا يُقارن">
+<meta property="og:type" content="website">
+
+<title>مناحل الالفي | عسل طبيعي أصيل</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+  *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+  
+  :root {
+    --bg-1: #0f0500;
+    --bg-2: #1a0a00;
+    --bg-3: #2d1500;
+    --gold: #c8860a;
+    --gold-light: #f0a500;
+    --gold-pale: #ffdc78;
+    --cream: #ffebb4;
+    --brown: #7a5530;
+    --brown-light: #b98a46;
+  }
+
+  html { scroll-behavior:smooth; }
+  
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: radial-gradient(ellipse at top, var(--bg-3) 0%, var(--bg-2) 40%, var(--bg-1) 100%);
+    min-height: 100vh;
+    color: var(--cream);
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  /* Honeycomb background */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 50%, rgba(240,165,0,0.05), transparent 50%),
+      radial-gradient(circle at 80% 80%, rgba(200,134,10,0.04), transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .honeycomb-bg {
+    position: fixed;
+    inset: 0;
+    opacity: 0.06;
+    pointer-events: none;
+    z-index: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 0L56 16.5v33L28 66 0 49.5v-33L28 0z' fill='none' stroke='%23f0a500' stroke-width='1'/%3E%3Cpath d='M28 66l28 16.5v33L28 132 0 115.5v-33L28 66z' fill='none' stroke='%23f0a500' stroke-width='1'/%3E%3C/svg%3E");
+    background-size: 56px 100px;
+  }
+
+  .container {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 36px;
+    animation: fadeInDown 0.8s ease-out;
+  }
+
+  .logo-wrap {
+    position: relative;
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo-wrap::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(240,165,0,0.3), transparent 70%);
+    animation: pulse 3s ease-in-out infinite;
+  }
+
+  .logo-circle {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-light), var(--gold));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 32px rgba(240,165,0,0.35), inset 0 -4px 12px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 1;
+    border: 3px solid var(--gold-pale);
+  }
+
+  .logo-circle svg {
+    width: 64px;
+    height: 64px;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.25));
+  }
+
+  .brand-name {
+    font-size: 2.6rem;
+    font-weight: 900;
+    color: var(--gold-pale);
+    text-shadow: 0 2px 20px rgba(240,165,0,0.3);
+    letter-spacing: -0.5px;
+    margin-bottom: 6px;
+    line-height: 1.1;
+  }
+
+  .brand-name-en {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 0.85rem;
+    color: var(--gold);
+    letter-spacing: 6px;
+    font-weight: 500;
+    margin-bottom: 14px;
+    opacity: 0.85;
+  }
+
+  .tagline {
+    font-size: 1.05rem;
+    color: var(--brown-light);
+    font-weight: 500;
+    line-height: 1.6;
+  }
+
+  /* Ornamental divider */
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 28px 0;
+    opacity: 0.7;
+  }
+
+  .divider-line {
+    flex: 0 1 80px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+
+  .divider-diamond {
+    width: 10px;
+    height: 10px;
+    background: var(--gold-light);
+    transform: rotate(45deg);
+    box-shadow: 0 0 8px rgba(240,165,0,0.5);
+  }
+
+  /* Links */
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 36px;
+  }
+
+  .link-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, rgba(45,21,0,0.95), rgba(30,13,0,0.9));
+    border: 1.5px solid rgba(200,134,10,0.3);
+    border-radius: 16px;
+    text-decoration: none;
+    color: var(--cream);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    animation: fadeInUp 0.6s ease-out backwards;
+  }
+
+  .link-card:nth-child(1) { animation-delay: 0.1s; }
+  .link-card:nth-child(2) { animation-delay: 0.2s; }
+  .link-card:nth-child(3) { animation-delay: 0.3s; }
+  .link-card:nth-child(4) { animation-delay: 0.4s; }
+
+  .link-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(240,165,0,0.1), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.6s;
+  }
+
+  .link-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--gold);
+    box-shadow: 0 8px 24px rgba(240,165,0,0.2), 0 0 0 1px rgba(240,165,0,0.3);
+  }
+
+  .link-card:hover::before {
+    transform: translateX(100%);
+  }
+
+  .link-card:active {
+    transform: translateY(-1px);
+  }
+
+  .link-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  }
+
+  .link-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .icon-facebook { background: linear-gradient(135deg, #1877f2, #0d5cbf); }
+  .icon-instagram { background: linear-gradient(135deg, #fdc068, #ed3479 50%, #6a3493); }
+  .icon-tiktok { background: linear-gradient(135deg, #0f0f0f, #2a2a2a); position: relative; }
+  .icon-whatsapp { background: linear-gradient(135deg, #25d366, #128c7e); }
+
+  .link-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .link-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--gold-pale);
+    margin-bottom: 2px;
+  }
+
+  .link-subtitle {
+    font-size: 0.85rem;
+    color: var(--brown-light);
+    font-weight: 400;
+  }
+
+  .link-arrow {
+    flex-shrink: 0;
+    color: var(--gold);
+    opacity: 0.5;
+    transition: all 0.3s;
+  }
+
+  .link-card:hover .link-arrow {
+    opacity: 1;
+    transform: translateX(-4px);
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding-top: 20px;
+  }
+
+  .footer-tagline {
+    font-size: 0.95rem;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .footer-sub {
+    font-size: 0.85rem;
+    color: var(--brown-light);
+    opacity: 0.7;
+    margin-bottom: 24px;
+  }
+
+  .credit {
+    font-size: 0.7rem;
+    color: var(--brown);
+    letter-spacing: 1px;
+    opacity: 0.6;
+  }
+
+  .credit a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  /* Animations */
+  @keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.6; }
+    50% { transform: scale(1.1); opacity: 0.3; }
+  }
+
+  /* Mobile tweaks */
+  @media (max-width: 380px) {
+    .brand-name { font-size: 2.2rem; }
+    .link-card { padding: 14px 16px; gap: 12px; }
+    .link-icon { width: 44px; height: 44px; }
+  }
+</style>
+</head>
+<body>
+<div class="honeycomb-bg"></div>
+
+<div class="container">
+
+  <header class="header">
+    <div class="logo-wrap">
+      <div class="logo-circle">
+        <!-- Bee + honey jar combined icon -->
+        <svg viewBox="0 0 64 64" fill="none">
+          <!-- Jar body -->
+          <rect x="18" y="22" width="28" height="32" rx="3" fill="#1a0a00" stroke="#0f0500" stroke-width="1.5"/>
+          <!-- Jar lid -->
+          <rect x="15" y="14" width="34" height="10" rx="2" fill="#0f0500"/>
+          <rect x="15" y="14" width="34" height="3" fill="#7a5530"/>
+          <!-- Honey inside -->
+          <rect x="20" y="32" width="24" height="20" rx="1" fill="#f0a500"/>
+          <!-- Honey shine -->
+          <rect x="22" y="34" width="3" height="14" rx="1" fill="#ffdc78" opacity="0.8"/>
+          <!-- Bee silhouette on jar -->
+          <ellipse cx="32" cy="42" rx="6" ry="4" fill="#1a0a00"/>
+          <rect x="29" y="40" width="1" height="4" fill="#f0a500"/>
+          <rect x="33" y="40" width="1" height="4" fill="#f0a500"/>
+          <ellipse cx="29" cy="40" rx="2" ry="1.5" fill="#fff" opacity="0.7"/>
+          <ellipse cx="35" cy="40" rx="2" ry="1.5" fill="#fff" opacity="0.7"/>
+        </svg>
+      </div>
+    </div>
+    <h1 class="brand-name">مناحل الالفي</h1>
+    <div class="brand-name-en">ALFIE'S HONEY</div>
+    <p class="tagline">عسل طبيعي أصيل من قلب الطبيعة</p>
+  </header>
+
+  <div class="divider">
+    <span class="divider-line"></span>
+    <span class="divider-diamond"></span>
+    <span class="divider-line"></span>
+  </div>
+
+  <nav class="links">
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/share/18couJhLDN/" target="_blank" rel="noopener" class="link-card">
+      <span class="link-icon icon-facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </span>
+      <div class="link-content">
+        <div class="link-title">فيسبوك</div>
+        <div class="link-subtitle">تابعنا على Facebook</div>
+      </div>
+      <span class="link-arrow">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 6l-6 6 6 6"/></svg>
+      </span>
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/alfies_honey_" target="_blank" rel="noopener" class="link-card">
+      <span class="link-icon icon-instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </span>
+      <div class="link-content">
+        <div class="link-title">انستجرام</div>
+        <div class="link-subtitle">تابعنا على Instagram</div>
+      </div>
+      <span class="link-arrow">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 6l-6 6 6 6"/></svg>
+      </span>
+    </a>
+
+    <!-- TikTok -->
+    <a href="https://www.tiktok.com/@alfiehoney12" target="_blank" rel="noopener" class="link-card">
+      <span class="link-icon icon-tiktok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005.8 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1.84-.1z"/></svg>
+      </span>
+      <div class="link-content">
+        <div class="link-title">تيك توك</div>
+        <div class="link-subtitle">تابعنا على TikTok</div>
+      </div>
+      <span class="link-arrow">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 6l-6 6 6 6"/></svg>
+      </span>
+    </a>
+  </nav>
+
+  <div class="divider">
+    <span class="divider-line"></span>
+    <span class="divider-diamond"></span>
+    <span class="divider-line"></span>
+  </div>
+
+  <footer class="footer">
+    <p class="footer-tagline">جودة مضمونة • عسل طبيعي 100%</p>
+    <p class="footer-sub">من قلب الطبيعة إلى مائدتك</p>
+    <p class="credit">Designed by <a href="https://onclick-eg.com" target="_blank" rel="noopener">OnClick Agency</a></p>
+  </footer>
+
+</div>
+
+</body>
+</html>
